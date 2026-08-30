@@ -1,0 +1,6 @@
+{
+  "name": "Skylark Drones",
+  "description": "Executive conversational business intelligence agent for Skylark Drones tracking work order execution, sales pipeline, accounts receivable, and leadership insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
